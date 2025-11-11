@@ -1,8 +1,12 @@
 # -Simple-Task-Scheduler-
 def schedule_task(task_name, priority):
     """Schedules a task based on its priority."""
-    print(f"Attempting to schedule task: {task_name}")
+import datetime # NEW: Import datetime module for timestamp
 
+def schedule_task(task_name, priority):
+    """Schedules a task based on its priority."""
+    
+schedule_task("Critical Backup", "High")
     if priority == "High":
         print(f"**ALERT**: Task '{task_name}' scheduled for IMMEDIATE execution.")
         return True
